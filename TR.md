@@ -56,6 +56,10 @@ Web güvenliği ve adli bilişimle ilgileniyorum. Uygulama günlüklerini incele
   </picture>
 </p>
 
+### GitHub katkı geçmişi
+
+[![GitHub katkı geçmişi](./activity.png)](https://github.com/necatbudak?tab=overview)
+
 ### Açık kaynak
 
 **[Trust Wallet · TrustConnect](https://github.com/trustwallet/trust-connect-sdk)** — Solana ve Bitcoin geliştiricileri için kurulum rehberindeki eksik React Query v5 bilgisini bildirdim ([issue #28](https://github.com/trustwallet/trust-connect-sdk/issues/28)) ve tüm ağlar için ortak gereksinimi görünür kılan dokümantasyon düzeltmesini açtım. İki React entegrasyonu da çalışma anında React Query v5’e bağımlı.

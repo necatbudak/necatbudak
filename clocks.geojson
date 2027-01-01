@@ -1,0 +1,53 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.006,
+          40.7128
+        ]
+      },
+      "properties": {
+        "city": "New York",
+        "event": "Session opened",
+        "clock": "04:59:58 -04:00",
+        "scenario": "Synthetic example"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9784,
+          41.0082
+        ]
+      },
+      "properties": {
+        "city": "Istanbul",
+        "event": "Report downloaded",
+        "clock": "12:00:02 +03:00",
+        "scenario": "Synthetic example"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21.9426,
+          64.1466
+        ]
+      },
+      "properties": {
+        "city": "Reykjavik",
+        "event": "Session revoked",
+        "clock": "09:00:04 UTC",
+        "scenario": "Synthetic example"
+      }
+    }
+  ]
+}

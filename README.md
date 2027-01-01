@@ -62,13 +62,6 @@ I’m interested in what web applications leave behind in their logs. A question
 - [audit-timeline-lab](https://github.com/necatbudak/audit-timeline-lab) — Reconstruct a timeline from audit records with different UTC offsets.
 - [contribution-calendar-csv](https://github.com/necatbudak/contribution-calendar-csv) — Export daily GitHub activity levels for your own heatmap.
 
-### GitHub contribution history
-
-[![GitHub contribution history](./activity.png)](https://github.com/necatbudak?tab=overview)
-
-[![Daily GitHub activity in 2026](./calendar-2026.svg)](https://github.com/necatbudak/calendar-csv-to-svg)
-
-
 ### Open source
 
 **[Trust Wallet · TrustConnect](https://github.com/trustwallet/trust-connect-sdk)** — Reported a missing installation detail for Solana and Bitcoin developers ([issue #28](https://github.com/trustwallet/trust-connect-sdk/issues/28)) and opened a documentation fix so the shared React Query v5 requirement is visible to every network. Both React integrations depend on React Query v5 at runtime.

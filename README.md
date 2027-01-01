@@ -56,6 +56,12 @@ I’m interested in what web applications leave behind in their logs. A question
   </picture>
 </p>
 
+### Tools you can run
+
+- [core-test-inventory](https://github.com/necatbudak/core-test-inventory) — Compare Bitcoin Core functional test files across releases.
+- [audit-timeline-lab](https://github.com/necatbudak/audit-timeline-lab) — Reconstruct a timeline from audit records with different UTC offsets.
+- [contribution-calendar-csv](https://github.com/necatbudak/contribution-calendar-csv) — Export daily GitHub activity levels for your own heatmap.
+
 ### GitHub contribution history
 
 [![GitHub contribution history](./activity.png)](https://github.com/necatbudak?tab=overview)

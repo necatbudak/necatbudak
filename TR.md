@@ -56,6 +56,12 @@ Web güvenliği ve adli bilişimle ilgileniyorum. Uygulama günlüklerini incele
   </picture>
 </p>
 
+### Çalıştırabileceğin araçlar
+
+- [core-test-inventory](https://github.com/necatbudak/core-test-inventory) — Bitcoin Core sürümlerinde eklenen ve kaldırılan test dosyalarını karşılaştır.
+- [audit-timeline-lab](https://github.com/necatbudak/audit-timeline-lab) — Farklı saat dilimlerindeki denetim kayıtlarını zaman sırasına koy.
+- [contribution-calendar-csv](https://github.com/necatbudak/contribution-calendar-csv) — GitHub katkı haritasındaki günlük yoğunlukları CSV olarak indir.
+
 ### GitHub katkı geçmişi
 
 [![GitHub katkı geçmişi](./activity.png)](https://github.com/necatbudak?tab=overview)

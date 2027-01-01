@@ -4,7 +4,24 @@
 
 Web güvenliği ve adli bilişimle ilgileniyorum. Uygulama günlüklerini incelerken ilk sorum şu oluyor. **Bu kayıtlarla neyi kanıtlayabiliriz?**
 
+### Açık kaynak
+
+**[Trust Wallet · TrustConnect #28](https://github.com/trustwallet/trust-connect-sdk/issues/28)** — Solana ve Bitcoin geliştiricileri için kurulum rehberindeki eksik React Query v5 bilgisini bildirdim.
+
+**Bitcoin Core · Bağımsız inceleme** — Sekiz sürümde işlevsel test dizini nasıl değişti?
+
+![Sekiz Bitcoin Core sürümünde Python dosyası sayısı](./core.png)
+
+[Sayımı tekrarla](./core_files.py) · [v32.0 dizinini incele](https://github.com/bitcoin/bitcoin/tree/v32.0/test/functional)
+
+Dizinin ilk seviyesinde yardımcı araçlar dahil Python dosyası sayısı 103’ten 284’e çıktı. Dosya sayısı test kapsamını ölçmez.
+
 ### Oturum iptal edildikten sonra mı dosya indirildi?
+
+[![New York · Reykjavik · Istanbul](./atlantic.png)](./clocks.geojson)
+
+Örnek olaylar · Yerel saatler · [Natural Earth](https://www.naturalearthdata.com/)
+
 
 Web sunucusu indirme saatini `12:00:02 +03:00`, kimlik servisi ise oturumun iptal saatini `09:00:04 UTC` olarak kaydetmiş. İlk bakışta dosya neredeyse üç saat sonra indirilmiş gibi görünüyor.
 

@@ -4,7 +4,24 @@
 
 I’m interested in what web applications leave behind in their logs. A question I like to start with is **what can we actually prove from these records?**
 
+### Open source
+
+**[Trust Wallet · TrustConnect #28](https://github.com/trustwallet/trust-connect-sdk/issues/28)** — Reported a missing installation detail for Solana and Bitcoin developers. Both React integrations depend on React Query v5.
+
+**Bitcoin Core · Independent study** — How has the functional test directory changed across releases?
+
+![Python file counts across eight Bitcoin Core releases](./core.png)
+
+[Reproduce the count](./core_files.py) · [Inspect v32.0](https://github.com/bitcoin/bitcoin/tree/v32.0/test/functional)
+
+The count grew from 103 to 284 top-level Python files, including helpers. File counts do not measure test coverage.
+
 ### Did the download happen after revocation?
+
+[![New York · Reykjavik · Istanbul](./atlantic.png)](./clocks.geojson)
+
+Synthetic events · Local times · [Natural Earth](https://www.naturalearthdata.com/)
+
 
 The web server recorded a download at `12:00:02 +03:00`. The identity service logged a session revocation at `09:00:04 UTC`. At a glance, the download looks almost three hours late.
 

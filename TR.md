@@ -1,6 +1,6 @@
 ![Necat Budak — İstanbul](./bosphorus.png)
 
-[28 Eylül 2019’dan beri GitHub’da](https://github.com/necatbudak?tab=overview&from=2019-09-28&to=2019-12-31) · [English](./README.md)
+**2009’dan beri yazılım geliştiriyorum** · İstanbul, Türkiye · [English](./README.md)
 
 Web güvenliği ve adli bilişimle ilgileniyorum. Uygulama günlüklerini incelerken ilk sorum şu oluyor. **Bu kayıtlarla neyi kanıtlayabiliriz?**
 

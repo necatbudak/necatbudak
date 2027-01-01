@@ -1,6 +1,6 @@
 ![Necat Budak — Web security and digital forensics, Istanbul](./bosphorus.png)
 
-[On GitHub since 28 September 2019](https://github.com/necatbudak?tab=overview&from=2019-09-28&to=2019-12-31) · [Türkçe](./TR.md)
+**Writing code since 2009** · Istanbul, Türkiye · [Türkçe](./TR.md)
 
 I’m interested in what web applications leave behind in their logs. A question I like to start with is **what can we actually prove from these records?**
 
